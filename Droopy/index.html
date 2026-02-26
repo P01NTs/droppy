@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Droopy Games</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div style="font-size: 28px">Droopy Games</div>
+      <button class="btn" type="button">Edit</button>
+    </header>
+
+    <div class="wrap">
+      <div class="card">
+        <div class="grid">
+          <div>
+            <h2>Choose your players</h2>
+            <div id="slots" class="panel list"></div>
+            <div class="note">Click a filled slot to remove the player.</div>
+          </div>
+
+          <div>
+            <h2>Available players :</h2>
+            <div id="available" class="panel list"></div>
+            <div class="note">
+              Click a player to assign them to the first free spot.
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <label style="display: flex; gap: 8px; align-items: center">
+            <span>Date:</span>
+            <input id="gameDate" type="date" />
+          </label>
+          <button id="nextBtn" class="btn" type="button" disabled>Next</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Supabase client (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
